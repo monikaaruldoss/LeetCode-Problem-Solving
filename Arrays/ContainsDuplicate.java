@@ -3,7 +3,6 @@ Time Complexity - O(n)
 Space Complexity - O(n)
 */
 
-package Arrays;
 import java.util.HashSet;
 class Solution {
     public boolean containsDuplicate(int[] nums) {

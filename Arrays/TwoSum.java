@@ -1,4 +1,3 @@
-package Arrays;
 /* 
 - Time Complexity: O(n) – We traverse the array once.
 - Space Complexity: O(n) – HashMap may store up to n elements.
